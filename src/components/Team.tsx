@@ -147,7 +147,7 @@ const Team = () => {
       links: { linkedin: 'https://www.linkedin.com/in/fernando-j/' },
     },
     {
-      name: 'Tianqin Li',
+      name: 'Jack Li',
       role: 'Chief Scientist',
       bio: "PhD Researcher in CMU CS Department. Work with Tai Sing Lee (NeurIPS Neuroscience ex-Director), Zico Kolter (CMU AI Director in Computer Science, OpenAI Board member), Ruslan Salakhutdinov (VP Research @ Meta, ex-Apple AI Director, Student of AI's Founding Father, Geoffrey Hinton), and Louis-Philippe Morency (Multimodal AI pioneer professor). Tianqin is also a fellow at Y Combinator. Research focuses on AI models and human intelligence. NeurIPS 2023 Oral presentation (selective 1% of all submissions). Guest lecturer in multiple CMU AI courses.",
       links: {
